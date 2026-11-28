@@ -11,6 +11,7 @@ README.md
 __pycache__/
 .pytest_cache/
 .venv/
+requirements.txt
 
 # system
 .DS_Store

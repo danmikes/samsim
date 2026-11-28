@@ -73,6 +73,7 @@ function renderInsolationChart(jsonData) {
     type: 'line',
     data: { datasets: datasets },
     options: {
+      animation: false,
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
@@ -125,6 +126,7 @@ function renderSimulationChart(jsonData) {
     type: 'line',
     data: { datasets: datasets },
     options: {
+      animation: false,
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
@@ -222,6 +224,7 @@ function renderLogisticChart(jsonData) {
     type: 'scatter',
     data: { datasets: datasets },
     options: {
+      animation: false,
       responsive: true,
       maintainAspectRatio: false,
       plugins: {

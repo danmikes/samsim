@@ -1,0 +1,16 @@
+[project]
+name = "samsim"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=3.0",
+    "gunicorn>=22",
+    "markdown>=3.5",
+    "markupsafe>=2.1",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

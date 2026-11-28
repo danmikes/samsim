@@ -1,8 +1,9 @@
 def create_simulation_chart(simulation, insolation):
   sample = simulation
+  r = lambda xs: [round(v, 4) for v in xs]
 
   chart_data = {
-    'time': [t / 1e6 for t in insolation['time']],
+    'time': r(t / 1e6 for t in insolation['time']),
     'datasets': []
   }
 
@@ -34,14 +35,15 @@ def create_simulation_chart(simulation, insolation):
   }
 
   for col, style in signals.items():
-    if col in style['source']:
-      if style['time_source'] == 'common':
-        time_data = chart_data['time']
-      else:
-        time_data = [t / 1e6 for t in sample[style['time_source']]]
+    if col not in style['source']:
+      continue
+
+    if style['time_source'] == 'common':
+      time_data = chart_data['time']
+    else:
+      time_data = r(t / 1e6 for t in sample[style['time_source']])
 
     dataset = {
-      'backgroundColor': style['color'] + '20',
       'borderColor': style['color'],
       'borderWidth': style['border_width'],
       'data': style['source'][col],

@@ -5,16 +5,16 @@
 - [github](https://github.com/danmikes/samsim)
 
 ## Install
-- `penv`
+- `fsync`
 
 ## Develop
-- `flask run`
+- `frun`
 - [view](http://localhost:5000)
 
 ## Test
-- `pytest`
+- `ftest`
 
 ## Deploy
-- `git push`
+- `fpush`
 - [health](https://dmikes.duckdns.org/health)
 - [view](https://dmikes.duckdns.org)

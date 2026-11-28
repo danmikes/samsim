@@ -1,5 +1,6 @@
 def create_insolation_chart(insolation):
-  time_millions = [t / 1e6 for t in insolation['time']]
+  r = lambda xs: [round(v, 4) for v in xs]
+  time_millions = r(t / 1e6 for t in insolation['time'])
 
   signals = {
     'signal_0': {
@@ -36,10 +37,9 @@ def create_insolation_chart(insolation):
   for col, style in signals.items():
     if col in insolation:
       chart_data['datasets'].append({
-        'backgroundColor': style['color'] + '20',
         'borderColor': style['color'],
         'borderWidth': style['border_width'],
-        'data': insolation[col],
+        'data': r(insolation[col]),
         'label': style['name'],
         'pointRadius': style['point_radius'],
       })
