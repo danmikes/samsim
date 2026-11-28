@@ -1,4 +1,4 @@
-# python3.11 | raspi
+# python3.9 | raspi
 Flask>=3.0
 markdown>=3.5
 gunicorn>=22
